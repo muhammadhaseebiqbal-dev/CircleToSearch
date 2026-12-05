@@ -62,6 +62,7 @@
     <string name="size_extra_large">Extra Large</string>
 
     <string name="google_lens">Google Lens</string>
+    <string name="google_gemini">Google Gemini</string>
     <string name="search_action_summary">Choose what the search gesture, accessibility button, and external shortcut open.</string>
     <string name="search_shortcut">Trigger search</string>
     <string name="lens_unavailable">Couldn’t open Google Lens. Install or update the Google or Google Lens app.</string>
